@@ -1,0 +1,11 @@
+[
+ {"name":"湘雅三医院官网","city":"长沙","kind":"官方","url":"https://www.xy3yy.com/notice/"},
+ {"name":"湖南省人社厅事业单位招聘","city":"按标题识别","kind":"官方","url":"https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/index.html"},
+ {"name":"湖南省卫健委人事信息","city":"按标题识别","kind":"官方","url":"https://wjw.hunan.gov.cn/wjw/gwyly/list_xxgk_tyxx.html"},
+ {"name":"长沙市人社局事业单位招聘","city":"长沙","kind":"官方","url":"https://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/"},
+ {"name":"长沙医疗招考汇总","city":"长沙","kind":"第三方","url":"https://www.pre.gongkaoleida.cn/area/1979-1980-0-2,60-0,124,125,126,128?page=1","radar":true},
+ {"name":"株洲医疗招考汇总","city":"株洲","kind":"第三方","url":"https://www.pre.gongkaoleida.cn/area/1979-1991-0-9,8,60,63-124","radar":true},
+ {"name":"湘潭医疗招考汇总","city":"湘潭","kind":"第三方","url":"https://www.pre.gongkaoleida.cn/area/1979-2002-0-62,9,8,60-124","radar":true},
+ {"name":"湖南中公医疗卫生招聘","city":"按标题识别","kind":"第三方","url":"https://www.zgsydw.com/hunan/yiliaoweisheng/"},
+ {"name":"湖南高层次医疗人才招聘","city":"按标题识别","kind":"第三方","url":"https://www.gccrcw.com/region/hunan/hnws/"}
+]
